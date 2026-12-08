@@ -462,6 +462,11 @@ html.js [data-reveal='mask']:not(.is-in) .media-inner {
 .line:last-child {
   margin-bottom: -0.3em;
 }
+/* Headings from Lines.astro keep their original spacing (they used to start with a
+   hidden screen-reader copy, so their first line never took the rule above). */
+.lines-heading > .line:first-child {
+  margin-top: 0;
+}
 .line > span {
   display: block;
 }

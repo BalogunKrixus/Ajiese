@@ -11,16 +11,17 @@ interface Props {
   id?: string;
 }
 const { lines, as: Tag = 'h2', class: cls, delay = 0, id } = Astro.props;
-const plain = lines.map((l) => l.replace(/<[^>]+>/g, '')).join(' ');
 ---
 
-<Tag class={cls} data-reveal="lines" style={`--d:${delay}s`} id={id}>
-  <span class="sr-only">{plain}</span>
+<Tag class:list={[cls, "lines-heading"]} data-reveal="lines" style={`--d:${delay}s`} id={id}>
   {
     lines.map((l, i) => (
-      <span class="line" aria-hidden="true">
-        <span style={`--i:${i}`} set:html={l} />
-      </span>
+      <>
+        {i > 0 && ' '}
+        <span class="line">
+          <span style={`--i:${i}`} set:html={l} />
+        </span>
+      </>
     ))
   }
 </Tag>

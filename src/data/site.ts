@@ -32,8 +32,24 @@ export const site = {
     'Cultural heritage',
     'Photography',
   ],
-  /** Other profiles that belong to the artist (add LinkedIn, Saatchi Art, etc. here). */
-  sameAs: ['https://www.instagram.com/ajiese_/'],
+  /** Christopher's design work, linked from the footer and About page. */
+  designPortfolio: {
+    label: 'Design portfolio',
+    url: 'https://www.balogunchris.com/',
+  },
+  linkedin: 'https://www.linkedin.com/in/christopher-balogun/',
+  /**
+   * Other profiles that belong to the artist. Search engines use these to understand that
+   * Ajiese, balogunchris.com and these profiles are the same Christopher Balogun.
+   * Add Saatchi Art, Artsy, etc. here as they go live.
+   */
+  sameAs: [
+    'https://www.instagram.com/ajiese_/',
+    'https://www.balogunchris.com/',
+    'https://www.linkedin.com/in/christopher-balogun/',
+    'https://www.behance.net/balogunchristopher',
+    'https://dribbble.com/krixus',
+  ],
 } as const;
 
 export const navigation = [

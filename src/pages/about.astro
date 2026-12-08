@@ -32,7 +32,6 @@ const background = [
   ['Based in', 'Leicester, United Kingdom'],
   ['Studied', 'Design Innovation and Management, De Montfort University'],
   ['Practice', 'An independent contemporary art practice in digital portraiture and collage'],
-  ['Design', 'Also works as a Senior UX and product designer: balogunchris.com'],
   ['Now', 'Exhibiting, building an international audience, and developing a body of work for exhibitions, public presentation and print sales'],
 ];
 ---
@@ -186,14 +185,7 @@ const background = [
               background.map(([k, v], i) => (
                 <div data-reveal="up" style={`--d:${i * 0.06}s`}>
                   <dt class="t-label muted">{k}</dt>
-                  <dd>{
-                    v.includes('balogunchris.com') ? (
-                      <>
-                        {v.replace('balogunchris.com', '')}
-                        <a class="link-underline" href={site.designPortfolio.url} rel="me">balogunchris.com</a>
-                      </>
-                    ) : v
-                  }</dd>
+                  <dd>{v}</dd>
                 </div>
               ))
             }

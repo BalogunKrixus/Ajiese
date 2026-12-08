@@ -23,10 +23,7 @@ export const personSchema = (base: URL, image?: string) => ({
   familyName: 'Balogun',
   alternateName: ['Ajiese', 'AJIESE', 'Christopher Balogun (Ajiese)'],
   jobTitle: 'Artist',
-  hasOccupation: [
-    { '@type': 'Occupation', name: 'Visual artist' },
-    { '@type': 'Occupation', name: 'UX and product designer' },
-  ],
+  hasOccupation: { '@type': 'Occupation', name: 'Visual artist' },
   description: site.defaultDescription,
   url: abs('/', base),
   ...(image ? { image: { '@type': 'ImageObject', url: image, caption: `${site.legalName} (Ajiese)` } } : {}),
